@@ -19,6 +19,8 @@ react · next.js · node · express
 postgresql · mongodb  
 docker  
 
+---
+
 ## currently
 - sde intern @ blue j  
 - building eventual ai: ai-native real estate transaction coordinator  
