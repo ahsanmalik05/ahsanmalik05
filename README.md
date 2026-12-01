@@ -19,24 +19,6 @@ react · next.js · node · express
 postgresql · mongodb  
 docker  
 
----
-
-## things i've built
-
-**full-stack collaboration platform @ ontario public service (≈60k users)**  
-react · node · postgres  
-worked on reliability, edge cases, and "why is prod like this"
-
-**async market-making framework**  
-low-latency trading system across dexes  
-focused on concurrency + performance
-
-**ai-powered education platform @ mety tech**  
-multilingual platform for ed master  
-csa templates to support learners across languages
-
----
-
 ## currently
 - sde intern @ blue j  
 - building eventual ai: ai-native real estate transaction coordinator  
