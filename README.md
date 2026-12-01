@@ -3,7 +3,6 @@ cs @ uoft (math minor, stats minor)
 sde intern @ blue j  
 uoft TA (csc263, winter 2026)
 
----
 
 ## what i'm into
 - building systems that scale and don't randomly break  
@@ -11,7 +10,6 @@ uoft TA (csc263, winter 2026)
 - backend / full-stack engineering  
 - side projects that start small and get out of hand  
 
----
 
 ## tech
 python · java · c++ · typescript · javascript  
@@ -19,7 +17,6 @@ react · next.js · node · express
 postgresql · mongodb  
 docker  
 
----
 
 ## currently
 - sde intern @ blue j  
@@ -27,7 +24,6 @@ docker
 - learning distributed systems + cloud stuff properly  
 - building random tools i don't always finish  
 
----
 
 ## misc
 - i overthink system design before writing code  
