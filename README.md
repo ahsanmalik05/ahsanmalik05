@@ -23,9 +23,3 @@ docker
 - building eventual ai: ai-native real estate transaction coordinator  
 - learning distributed systems + cloud stuff properly  
 - building random tools i don't always finish  
-
-
-## misc
-- i overthink system design before writing code  
-- toronto food rotation is a core system dependency  
-- "just one more feature" is a known bug in my workflow
